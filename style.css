@@ -1,0 +1,44 @@
+body {
+  background: url("https://www.transparenttextures.com/patterns/asfalt-dark.png");
+  background-color: #000033;
+  color: #00ffcc;
+  font-family: "Comic Sans MS", Verdana, Arial;
+}
+
+h1 {
+  color: #ff00ff;
+  text-shadow: 3px 3px #000;
+}
+
+h2 {
+  color: #ffff00;
+}
+
+a {
+  color: #00ffff;
+}
+
+a:hover {
+  background-color: #ffff00;
+  color: #000;
+}
+
+marquee {
+  color: white;
+  font-weight: bold;
+}
+
+.intro {
+  font-size: 18px;
+}
+
+.hint {
+  color: #555;
+  font-size: 12px;
+}
+
+/* EASTER EGG #2 */
+body::after {
+  content: "you are not supposed to see this";
+  display: none;
+}
